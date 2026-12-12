@@ -1,0 +1,11 @@
+# Secrets: keep credentials out of git
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
